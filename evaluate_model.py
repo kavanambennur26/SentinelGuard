@@ -16,7 +16,6 @@ from sklearn.metrics import (
 
 MODEL_PATH = Path("sentinelguard_model.pkl")
 DATA_PATH = Path("data") / "creditcard.csv"
-
 print("\n========== SENTINELGUARD EVALUATION ==========\n")
 
 # Load existing model

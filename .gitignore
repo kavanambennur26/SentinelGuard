@@ -29,3 +29,6 @@ appOld.py
 sentinelguard_model.pkl
 sentinelguard_model_backup.pkl
 sentinelguard_xgboost.pkl
+# Experimental model files
+sentinelguard_*_backup.pkl
+sentinelguard_*_candidate.pkl

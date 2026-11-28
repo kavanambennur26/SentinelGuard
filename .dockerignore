@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+*.csv
+.git/
+.vscode/
+*.log
+sentinelguard_*_backup.pkl
+sentinelguard_*_candidate.pkl

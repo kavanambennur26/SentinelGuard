@@ -793,11 +793,11 @@ if results is not None:
     )
 
     latency = metric_value(
-        saved_metrics,
-        "inference_latency_ms",
-        "latency_ms",
-        "Inference Latency (ms)"
-    )
+    saved_artifact,
+    "inference_latency_ms",
+    "latency_ms",
+    "Inference Latency (ms)"
+)
 
     metric_cols = st.columns(4)
 
