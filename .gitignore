@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset
+data/
+*.csv
+!drift_report.csv
+
+# Temporary files
+*.log
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+# Old and unused files
+appOld.py
+sentinelguard_model.pkl
+sentinelguard_model_backup.pkl
+sentinelguard_xgboost.pkl
