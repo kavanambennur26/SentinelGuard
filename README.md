@@ -75,7 +75,7 @@ Generated visualizations:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kavanambennur26/SentinelGuard.git
 cd SentinelGuard
 ```
 
