@@ -148,3 +148,21 @@ SentinelGuard/
 **SentinelGuard – Banking Fraud Intelligence Platform**
 
 Developed as part of an AI/ML project portfolio.
+
+### API Load Testing (Docker)
+
+The Dockerized FastAPI prediction endpoint was tested with 100 sequential requests.
+
+| Metric | Result |
+|---|---:|
+| Total Requests | 100 |
+| Successful Requests | 100 |
+| Failed Requests | 0 |
+| Average Response Time | 18.98 ms |
+| Median Response Time | 15.76 ms |
+| Minimum Response Time | 10.64 ms |
+| Maximum Response Time | 124.10 ms |
+
+All 100 requests completed successfully in this sequential test.
+These results represent a basic API load test, not a concurrent
+stress test.
